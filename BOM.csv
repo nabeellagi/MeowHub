@@ -1,0 +1,12 @@
+Item,Description,Quantity,Unit Price ($),Total Price ($),URL,Running Total ($ with tax)
+100nf Capacitor,"C1,C10,C12,C3,C6,C8",6,0.0023,0.0138,https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525,0.0138
+330Ω Resistor,"R10,R11,R12,R13,R14,R15,R16,R9",8,0.0012,0.0096,https://jlcpcb.com/partdetail/25847-0402WGF3300TCE/C25104,0.0234
+5.1KΩ Resistor,"R1,R2,R3,R4,R5,R6,R7,R8",8,0.0009,0.0072,https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905,0.0306
+TYPE-C 16PIN 2MD,USB C ports Upstream and Downstream,4,0.0736,0.2944,https://jlcpcb.com/partdetail/SHOUHAN-TYPE_C_16PIN_2MD_073/C2765186,0.325
+1uF Capacitor,"C11,C13,C14,C15,C16,C17,C18,C19,C2,C20,C4,C5,C7,C9",14,0.0069,0.0966,https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923,0.4216
+10.0 QHHTZB6.3 (USB-A-TH_10.0QHHTZB6.3),USB A ports downstream,4,0.0662,0.2648,https://jlcpcb.com/partdetail/SHOUHAN-10_0_QHHTZB63/C668591,0.6864
+SL2.1S,USB hub chip,2,0.2506,0.5012,https://jlcpcb.com/partdetail/CoreChips-SL21s/C2684433,1.1876
+19-217/BHC-ZL1M2RY/3T,LEDs for connection indicator,8,0.0215,0.172,https://jlcpcb.com/partdetail/EverlightElec-19_217_BHC_ZL1M2RY3T/C72041,1.3596
+PCB Price,Engineering Fee + Board,1,4.3,4.3,http://jlcpcb.com/,5.6596
+PCBA Price,PCBA price excluding components per board,1,10.375,10.375,http://jlcpcb.com/,16.0346
+M2.5x8mm Screws,Attaching the enclosure and PCB,12,0.051,0.612,https://www.tokopedia.com/3dinjakarta/baut-m2-5-flat-low-profile-ss-4-6-8-10-m2-5x4-m2-5x6-m2-5x8-m2-5x10-m2-5x8-0244a?extParam=ivf%3Dfalse%26keyword%3Dm2.5x8%26search_id%3D20260613130123577BCC914F9E550363GD%26src%3Dsearch&t_id=1781355707738&t_st=1&t_pp=search_result&t_efo=search_pure_goods_card&t_ef=goods_search&t_sm=&t_spt=search_result,16.6466
