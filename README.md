@@ -4,19 +4,15 @@
   <img src="zine/zine.png" alt="MeowHub Zine" width="400"/>
 </p>
 
-A compact, carryable USB hub with a cat-shaped PCB and enclosure — purple, portable, and Oneshot-themed. MeowHub gives you **3 USB-C** and **4 USB-A** downstream ports in a package small enough to put in your bag! Two Niko stickers (the cat looking character from the indie game Oneshot) sit on the top and bottom of the enclosure, for more cuteness.
+A compact, carryable USB hub with a cat-shaped PCB and enclosure — purple, portable, and Oneshot-themed. MeowHub gives you **3 USB-C** and **4 USB-A** downstream ports! Small enough to put in your bag! Two Niko stickers (the cat looking character from the indie game Oneshot) sit on the top and bottom of the enclosure, for more cuteness.
 
 ---
 
 ## Why I Made This
 
-A few things came together at once.
+So basically I accidentally broke my 7-port USB hub; that's the first reason. But second, as a part of my early attempts at making KiCad and Onshape projects, I wanted to make a simple project that would teach me a lot of the basics of electronics!
 
-I broke my USB hub. That was the practical push. But aside from that, I wanted do create a polished hardware project (PCB layout in KiCad and enclosure design in Onshape).
-MeowHub was that project: real schematics and PCB design, with a real enclosure, that I could actually use. This was one of my early attempts on making hardware based projects!
-
-And honestly? I just wanted to make something silly-looking. Functional hardware doesn't have to be boring.
-
+That's how MeowHub was born! Made with real schematics and PCB design with a real enclosure that I could actually use. This was one of my early attempts at making hardware-based projects!
 ---
 
 ## How to Use It
@@ -37,7 +33,7 @@ These are all the components that go into one MeowHub unit.
 | 330Ω Resistor | R9-R16 | 8 | $0.0012 | $0.0096 | [JLCPCB](https://jlcpcb.com/partdetail/25847-0402WGF3300TCE/C25104) |
 | 5.1KΩ Resistor | R1-R8 | 8 | $0.0009 | $0.0072 | [JLCPCB](https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905) |
 | TYPE-C 16PIN 2MD | USB-C ports (upstream + downstream) | 4 | $0.0736 | $0.2944 | [JLCPCB](https://jlcpcb.com/partdetail/SHOUHAN-TYPE_C_16PIN_2MD_073/C2765186) |
-| 1uF Capacitor | C2, C4, C5, C7, C9, C11, C13–C20 | 14 | $0.0069 | $0.0966 | [JLCPCB](https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923) |
+| 1uF Capacitor | C2, C4, C5, C7, C9, C11, C13-C20 | 14 | $0.0069 | $0.0966 | [JLCPCB](https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923) |
 | USB-A TH 10.0 QHHTZB6.3 | USB-A downstream ports | 4 | $0.0662 | $0.2648 | [JLCPCB](https://jlcpcb.com/partdetail/SHOUHAN-10_0_QHHTZB63/C668591) |
 | SL2.1S | USB hub controller chip | 2 | $0.2506 | $0.5012 | [JLCPCB](https://jlcpcb.com/partdetail/CoreChips-SL21s/C2684433) |
 | 19-217/BHC-ZL1M2RY/3T | LEDs for connection indicator | 8 | $0.0215 | $0.1720 | [JLCPCB](https://jlcpcb.com/partdetail/EverlightElec-19_217_BHC_ZL1M2RY3T/C72041) |
@@ -88,4 +84,4 @@ Designed in Onshape.
 ## Made for Fallout Hackathon
 
 This project was submitted to the Fallout Hackathon.
-Thanks for checking it out!
+Thanks for reading this long readme!
